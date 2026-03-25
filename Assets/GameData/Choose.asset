@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 38ed1299391a4d845bc80f6800cb8b50, type: 3}
+  m_Name: Choose
+  m_EditorClassIdentifier: Assembly-CSharp::GridConfig
+  cellSize: 1
+  gridWidth: 28
+  gridHeight: 30
+  gridOrigin: {x: 0.5, y: 0.5}
+  autoCenter: 1
+  gridColor: {r: 0.5, g: 0.5, b: 0.5, a: 0.3}
+  gridHighlightColor: {r: 1, g: 1, b: 0, a: 0.5}
+  gridLineWidth: 0.02
+  showGridCoordinates: 1

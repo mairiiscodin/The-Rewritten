@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de2ed09616384d24097dde429e8a70d6, type: 3}
+  m_Name: Start
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  lines:
+  - portraitImage: {fileID: 4012337298808273448, guid: b941255f9bc882f4989b7cadd7de3d80, type: 3}
+    characterName: "Ng\u01B0\u1EDDi Ch\u1ECB"
+    dialoguePanel: {fileID: -4294376754702429540, guid: d7ae7aa96533dfe48acc5c18555a67e5, type: 3}
+    text: "B\u1ED1ng B\u1ED1ng Bang Bang, l\xEAn \u0103n c\u01A1m v\xE0ng c\u01A1m
+      b\u1EA1c nh\xE0 ta."
+    enablePaperShake: 0
+  - portraitImage: {fileID: 4012337298808273448, guid: b941255f9bc882f4989b7cadd7de3d80, type: 3}
+    characterName: "Ng\u01B0\u1EDDi Ch\u1ECB"
+    dialoguePanel: {fileID: -4294376754702429540, guid: d7ae7aa96533dfe48acc5c18555a67e5, type: 3}
+    text: "Sao nay kh\xF4ng th\u1EA5y 2 \u0111\u1EE9a l\xEAn nh\u1EC9??? "
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "M\u1EB9 K\u1EBF"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "N\xE0y c\xE1i con kia, m\xE0y ng\xF3 c\xE1i chum l\xE0m g\xEC th\u1EBF
+      ?"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "M\u1EB9 K\u1EBF"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "\u0110\u1EEBng t\xECm b\u1ECDn n\xF3 n\u1EEFa, tao \u0103n h\u1EBFt r\u1ED3i,
+      c\xF2n x\u01B0\u01A1ng th\xF4i."
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "M\u1EB9 K\u1EBF"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "\xC0, gi\u1EDD tao v\u1EDBi em ra ngo\xE0i \u0111\u1EA7u l\xE0ng."
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "M\u1EB9 K\u1EBF"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "Ch\u1ED7 \u0111\xF3 \u0111ang c\xF3 h\u1ED9i th\u1EED gi\xE0y vua t\u1ED5
+      ch\u1EE9c."
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "M\u1EB9 K\u1EBF"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "Nh\u01B0ng theo m\u1EB9 th\xEC m\xE0y n\xEAn \u1EDF nh\xE0 \u0111i. "
+    enablePaperShake: 0
+  - portraitImage: {fileID: 4012337298808273448, guid: b941255f9bc882f4989b7cadd7de3d80, type: 3}
+    characterName: "Ng\u01B0\u1EDDi Ch\u1ECB"
+    dialoguePanel: {fileID: -4294376754702429540, guid: d7ae7aa96533dfe48acc5c18555a67e5, type: 3}
+    text: "Nh\u01B0ng con c\u0169ng mu\u1ED1n \u0111i \u1EA1...."
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "M\u1EB9 k\u1EBF"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "Th\u1EBF gi\u1EDD m\xE0y \u0111\u1EBFm \u0111\u01B0\u1EE3c h\u1EBFt \u0111\u1ED1ng
+      th\xF3c v\u1EDBi g\u1EA1o \u1EDF kia th\xEC tao cho \u0111i."
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "M\u1EB9 k\u1EBF"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "Th\u1EBF nh\xE9, kh\xF4ng \u0111\u01B0\u1EE3c th\xEC \u0111\u1EEBng c\xF3
+      tr\xE1ch, tao \u0111i \u0111\xE2y."
+    enablePaperShake: 0

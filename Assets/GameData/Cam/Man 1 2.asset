@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de2ed09616384d24097dde429e8a70d6, type: 3}
+  m_Name: Man 1 2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  lines:
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "Ng\u01B0\u1EDDi M\u1EB9"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "Con g\xE1i, \u0103n qu\u1EA3 tr\u1EE9ng s\xE1n n\xE0y \u0111i, nh\u1ECF
+      m\xE0 c\xF3 v\xF5 l\u1EAFm!"
+    enablePaperShake: 1

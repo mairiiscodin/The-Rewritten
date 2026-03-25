@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de2ed09616384d24097dde429e8a70d6, type: 3}
+  m_Name: 2.2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  lines:
+  - portraitImage: {fileID: 5913614044115732967, guid: 743ad3a9db36114458044bf7ac50da55, type: 3}
+    characterName: "Ng\u01B0\u1EDDi Em"
+    dialoguePanel: {fileID: 932266377009675251, guid: 6089fffc1da58e645b78ffcce30b7dad, type: 3}
+    text: "N\xE0y b\xE0 ch\u1ECB kia, sao m\xE0 b\xE0 ra kh\u1ECFi ph\xF2ng \u0111\u01B0\u1EE3c
+      v\u1EADy"
+    enablePaperShake: 1
+  - portraitImage: {fileID: 5913614044115732967, guid: 743ad3a9db36114458044bf7ac50da55, type: 3}
+    characterName: "Ng\u01B0\u1EDDi Em"
+    dialoguePanel: {fileID: 932266377009675251, guid: 6089fffc1da58e645b78ffcce30b7dad, type: 3}
+    text: "R\xF5 l\xE0 t\xF4i \u0111\xE3 c\xE0i ch\u1ED1t r\u1ED3i m\xE0 !"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 5913614044115732967, guid: 743ad3a9db36114458044bf7ac50da55, type: 3}
+    characterName: "Ng\u01B0\u1EDDi Em"
+    dialoguePanel: {fileID: 932266377009675251, guid: 6089fffc1da58e645b78ffcce30b7dad, type: 3}
+    text: "Nh\u01B0ng kh\u1ECFi \u0111i, ti\u1EC7n \u0111\xE2y b\xE0 d\u1ECDn d\u1EB9p
+      nh\xE0 gi\xFAp t\xF4i \u0111i"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 4012337298808273448, guid: b941255f9bc882f4989b7cadd7de3d80, type: 3}
+    characterName: "Ng\u01B0\u1EDDi Ch\u1ECB"
+    dialoguePanel: {fileID: -4294376754702429540, guid: d7ae7aa96533dfe48acc5c18555a67e5, type: 3}
+    text: "Nh\u01B0ng ch\u1ECB \u0111ang c\xF3 vi\u1EC7c c\u1EA7n ra ngo\xE0i"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 5913614044115732967, guid: 743ad3a9db36114458044bf7ac50da55, type: 3}
+    characterName: "Ng\u01B0\u1EDDi Em"
+    dialoguePanel: {fileID: 932266377009675251, guid: 6089fffc1da58e645b78ffcce30b7dad, type: 3}
+    text: "Th\xEC sao, xong \u0111i r\u1ED3i \u0111i \u0111\xE2u th\xEC \u0111i"
+    enablePaperShake: 0

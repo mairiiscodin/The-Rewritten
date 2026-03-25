@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de2ed09616384d24097dde429e8a70d6, type: 3}
+  m_Name: 2.1 3
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  lines:
+  - portraitImage: {fileID: 5913614044115732967, guid: 743ad3a9db36114458044bf7ac50da55, type: 3}
+    characterName: "Ng\u01B0\u1EDDi Em"
+    dialoguePanel: {fileID: 932266377009675251, guid: 6089fffc1da58e645b78ffcce30b7dad, type: 3}
+    text: "M\u1EB9 g\u1ECDi con \u1EA1?"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "M\u1EB9"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "Con g\xE1i \xE0, \u0111\u1EEBng t\u1EF1 nh\u1ED1t m\xECnh trong ph\xF2ng
+      n\u1EEFa"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "M\u1EB9"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "M\u1ECDi chuy\u1EC7n c\u0169ng qua r\u1ED3i, kh\xF4ng ai bi\u1EBFt l\xE0
+      do con l\xE0m \u0111\xE2u"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 5913614044115732967, guid: 743ad3a9db36114458044bf7ac50da55, type: 3}
+    characterName: "Ng\u01B0\u1EDDi Em"
+    dialoguePanel: {fileID: 932266377009675251, guid: 6089fffc1da58e645b78ffcce30b7dad, type: 3}
+    text: "...Con s\u1EBD c\u1ED1 \u1EA1"
+    enablePaperShake: 0

@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: a9b4f776bd283d94fbc374a863f19558
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4322729675391095078
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_0"
+  - first:
+      213: -842565320402852367
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_1"
+  - first:
+      213: 6253682489124296867
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_2"
+  - first:
+      213: 869702672666688411
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_3"
+  - first:
+      213: 7802255329528606274
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_4"
+  - first:
+      213: 7485151496986512711
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_5"
+  - first:
+      213: -2601811764811004665
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_6"
+  - first:
+      213: 9123844304548261618
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_7"
+  - first:
+      213: -2813102028814094587
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_8"
+  - first:
+      213: 1754218108658163231
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_9"
+  - first:
+      213: -2466429628408886274
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_10"
+  - first:
+      213: 8154231822974968220
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_11"
+  - first:
+      213: -8667079141385181794
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_12"
+  - first:
+      213: -5552179876822177854
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_13"
+  - first:
+      213: 3249553572313465652
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_14"
+  - first:
+      213: -1756382492929962858
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_15"
+  - first:
+      213: -5115694552108285553
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_16"
+  - first:
+      213: -8432535470757777628
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_17"
+  - first:
+      213: -3539793525636286516
+    second: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_18"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_0"
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 1518
+        width: 134
+        height: 304
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ade264653449204c0800000000000000
+      internalID: -4322729675391095078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_1"
+      rect:
+        serializedVersion: 2
+        x: 1292
+        y: 1767
+        width: 156
+        height: 156
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f523512e4b9e44f0800000000000000
+      internalID: -842565320402852367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_2"
+      rect:
+        serializedVersion: 2
+        x: 1848
+        y: 1595
+        width: 158
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a89556271b89c650800000000000000
+      internalID: 6253682489124296867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_3"
+      rect:
+        serializedVersion: 2
+        x: 725
+        y: 1487
+        width: 247
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9b718019fdc11c00800000000000000
+      internalID: 869702672666688411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_4"
+      rect:
+        serializedVersion: 2
+        x: 1293
+        y: 1554
+        width: 162
+        height: 207
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24e637352ed274c60800000000000000
+      internalID: 7802255329528606274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_5"
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 921
+        width: 266
+        height: 202
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 74d4dd3e0a990e760800000000000000
+      internalID: 7485151496986512711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_6"
+      rect:
+        serializedVersion: 2
+        x: 699
+        y: 754
+        width: 309
+        height: 378
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70502022cf184ebd0800000000000000
+      internalID: -2601811764811004665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_7"
+      rect:
+        serializedVersion: 2
+        x: 1236
+        y: 783
+        width: 220
+        height: 554
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fee1960e086e9e70800000000000000
+      internalID: 9123844304548261618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_8"
+      rect:
+        serializedVersion: 2
+        x: 1589
+        y: 1078
+        width: 253
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50fea97fb9ad5f8d0800000000000000
+      internalID: -2813102028814094587
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_9"
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 718
+        width: 219
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1e9029531c385810800000000000000
+      internalID: 1754218108658163231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_10"
+      rect:
+        serializedVersion: 2
+        x: 1750
+        y: 787
+        width: 231
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efb8037125b75cdd0800000000000000
+      internalID: -2466429628408886274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_11"
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 327
+        width: 88
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c91eb98d3a6a92170800000000000000
+      internalID: 8154231822974968220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_12"
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 351
+        width: 87
+        height: 227
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e95e989e07958b780800000000000000
+      internalID: -8667079141385181794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_13"
+      rect:
+        serializedVersion: 2
+        x: 1849
+        y: 385
+        width: 97
+        height: 232
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c721f891d1b2f2b0800000000000000
+      internalID: -5552179876822177854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_14"
+      rect:
+        serializedVersion: 2
+        x: 97
+        y: 153
+        width: 85
+        height: 154
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4338854d1cbb81d20800000000000000
+      internalID: 3249553572313465652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_15"
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 111
+        width: 220
+        height: 94
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69cc13bad6310a7e0800000000000000
+      internalID: -1756382492929962858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_16"
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 140
+        width: 85
+        height: 200
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f814f22b8e66109b0800000000000000
+      internalID: -5115694552108285553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_17"
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 151
+        width: 78
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42fe995baad99fa80800000000000000
+      internalID: -8432535470757777628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_18"
+      rect:
+        serializedVersion: 2
+        x: 1616
+        y: 123
+        width: 100
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc7b8360b8020eec0800000000000000
+      internalID: -3539793525636286516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_0": -4322729675391095078
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_1": -842565320402852367
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_10": -2466429628408886274
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_11": 8154231822974968220
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_12": -8667079141385181794
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_13": -5552179876822177854
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_14": 3249553572313465652
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_15": -1756382492929962858
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_16": -5115694552108285553
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_17": -8432535470757777628
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_18": -3539793525636286516
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_2": 6253682489124296867
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_3": 869702672666688411
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_4": 7802255329528606274
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_5": 7485151496986512711
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_6": -2601811764811004665
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_7": 9123844304548261618
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_8": -2813102028814094587
+      "Kho\u0302ng Co\u0301 Tie\u0302u \u0110e\u0302\u030032_20260317201840_9": 1754218108658163231
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

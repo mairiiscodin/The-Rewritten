@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de2ed09616384d24097dde429e8a70d6, type: 3}
+  m_Name: 2.1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  lines:
+  - portraitImage: {fileID: 5913614044115732967, guid: 743ad3a9db36114458044bf7ac50da55, type: 3}
+    characterName: "Ng\u01B0\u1EDDi Em"
+    dialoguePanel: {fileID: 932266377009675251, guid: 6089fffc1da58e645b78ffcce30b7dad, type: 3}
+    text: "C\xF3 ti\u1EBFng g\xEC ngo\xE0i c\u1EEDa v\u1EADy"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 4073685139826814243, guid: 9b93c31434cd01548ba267de954819bd, type: 3}
+    characterName: "B\u1ED1"
+    dialoguePanel: {fileID: -5425142717520563943, guid: cd44230aa919f4d468fd489ac8ee37b9, type: 3}
+    text: "Con g\xE1i \xE0, ba \u0111\xE2y"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 4073685139826814243, guid: 9b93c31434cd01548ba267de954819bd, type: 3}
+    characterName: "B\u1ED1"
+    dialoguePanel: {fileID: -5425142717520563943, guid: cd44230aa919f4d468fd489ac8ee37b9, type: 3}
+    text: "Nay m\u1EB9 con \u0111i v\u1EAFng, ba c\xF4 \u0111\u01A1n qu\xE1"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 4073685139826814243, guid: 9b93c31434cd01548ba267de954819bd, type: 3}
+    characterName: "B\u1ED1"
+    dialoguePanel: {fileID: -5425142717520563943, guid: cd44230aa919f4d468fd489ac8ee37b9, type: 3}
+    text: "C\u1ED9c c\u1ED9c c\u1ED9c, ta bi\u1EBFt v\u1EABn c\xF2n th\u1EE9c m\xE0"
+    enablePaperShake: 1
+  - portraitImage: {fileID: 5913614044115732967, guid: 743ad3a9db36114458044bf7ac50da55, type: 3}
+    characterName: "C\xE1m"
+    dialoguePanel: {fileID: 932266377009675251, guid: 6089fffc1da58e645b78ffcce30b7dad, type: 3}
+    text: "(M\xECnh ph\u1EA3i ch\u1EB7n c\u1EEDa kh\xF4ng cho l\xE3o \u0111\u1EA5y
+      v\xF4)"
+    enablePaperShake: 0

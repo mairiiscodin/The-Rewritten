@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: f334624a97475bf43b0a7a251eb89257
+  - enabled: 1
+    path: Assets/Scenes/Cutscene.unity
+    guid: 96a93ed33163ba744b0741180c06d540
+  - enabled: 1
+    path: Assets/Scenes/Choose.unity
+    guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 1
+    path: Assets/Scenes/Man1.unity
+    guid: 27010a4f3cc09064493de1f09810949b
+  - enabled: 1
+    path: Assets/Scenes/cutscene1to2.unity
+    guid: 8fab1debaef064d409a44652d86926e2
+  - enabled: 1
+    path: Assets/Scenes/Man2.unity
+    guid: 72f81da548ad9184193c3f4108192eb5
+  - enabled: 1
+    path: Assets/Scenes/Man1 1.unity
+    guid: 4d9fb49cadbd7f24c9e14a6f37ea6354
+  - enabled: 1
+    path: Assets/Scenes/Man3.unity
+    guid: d52cc39f8caa78f409c054d11cd29cfb
+  - enabled: 1
+    path: Assets/Scenes/ManMiniGameCa.unity
+    guid: b97f2335e8575eb48a7b41cf2c207375
+  - enabled: 1
+    path: Assets/Scenes/Man3 1.unity
+    guid: 5f536ee882899d649b54bd6a982ee65b
+  - enabled: 1
+    path: Assets/Scenes/Cutscene 3-4.unity
+    guid: 9f11d15951c925649a0bcd991605fa27
+  - enabled: 1
+    path: Assets/Scenes/Man 4.unity
+    guid: 6d5000c811c589d4c9a76db33254ebe8
+  - enabled: 1
+    path: Assets/Scenes/Man 5.unity
+    guid: 14777ca3eef8b514ab0c30cabf35fbfc
+  - enabled: 1
+    path: Assets/Scenes/Cam/Cutscene Cam 1 - 2.unity
+    guid: 5d262a9e56631cd4887023af4de04d35
+  - enabled: 1
+    path: Assets/Scenes/Cam/Cam2.unity
+    guid: 4010d64344551fa43b12ca65f25f4951
+  - enabled: 1
+    path: Assets/Scenes/Cam/Cam1.unity
+    guid: e9cdc32e5b3b8bd49a8c8894aad64072
+  - enabled: 1
+    path: Assets/Scenes/Cam/ManMiniDao.unity
+    guid: 48395a52b12d9084894cd5b8c5889166
+  - enabled: 1
+    path: Assets/Scenes/Cam/Cam In House.unity
+    guid: 62b963ce486d1294e9d72a4e54629c48
+  - enabled: 1
+    path: Assets/Scenes/Ending Tam.unity
+    guid: 15bbb6d488e8fbe4680f648f111347b5
+  - enabled: 1
+    path: Assets/Scenes/Choose Cam.unity
+    guid: 246703ed8d8850d47b28b1c5e33e5707
+  - enabled: 1
+    path: Assets/Scenes/Cam/ManMiniChay.unity
+    guid: 143b32e6816bf0540a75d6b9dc5a786d
+  - enabled: 1
+    path: Assets/Scenes/Cam/Cutscene Sau Chay.unity
+    guid: 2fec784451618b041b26b75ef342d660
+  - enabled: 1
+    path: Assets/Scenes/Cam/EndCam.unity
+    guid: ef6acc4ca4e61334cad130f6af8f72da
+  - enabled: 1
+    path: Assets/Scenes/Cam/End2.unity
+    guid: 1268aafeb066e564ab1d9323ad3da0d8
+  - enabled: 1
+    path: Assets/Scenes/Cam/End1.unity
+    guid: c1babae6de34ff74bbe29803061e6e8a
+  m_configObjects:
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
+  m_UseUCBPForAssetBundles: 0

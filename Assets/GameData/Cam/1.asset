@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de2ed09616384d24097dde429e8a70d6, type: 3}
+  m_Name: 1
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  lines:
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "Ng\u01B0\u1EDDi M\u1EB9"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "\u0110\xFAng r\u1ED3i con \u0111\xE3 xinh l\xEAn x\xEDu r\u1ED3i \u0111\xF3"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "Ng\u01B0\u1EDDi M\u1EB9"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "Con c\u1EE9 nh\u1ECF n\u01B0\u1EDBc c\xE2y c\xE0 \u0111\u1ED9c d\u01B0\u1EE3c
+      l\xE0 ch\u1EA3 m\u1EA5y m\u1EAFt s\u1EBD long lanh nh\u01B0 con kia th\xF4i"
+    enablePaperShake: 0

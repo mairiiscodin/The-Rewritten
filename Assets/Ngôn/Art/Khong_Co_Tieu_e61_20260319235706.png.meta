@@ -1,0 +1,741 @@
+fileFormatVersion: 2
+guid: 3cccb0afccba39a408ee4619872b4d24
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2500129792994165315
+    second: Khong_Co_Tieu_e61_20260319235706_0
+  - first:
+      213: -2969004112038161394
+    second: Khong_Co_Tieu_e61_20260319235706_1
+  - first:
+      213: -8906466859179139562
+    second: Khong_Co_Tieu_e61_20260319235706_2
+  - first:
+      213: -4201817699492792281
+    second: Khong_Co_Tieu_e61_20260319235706_3
+  - first:
+      213: -1282667790392892832
+    second: Khong_Co_Tieu_e61_20260319235706_4
+  - first:
+      213: -6928079900168036354
+    second: Khong_Co_Tieu_e61_20260319235706_5
+  - first:
+      213: -6516646422255389258
+    second: Khong_Co_Tieu_e61_20260319235706_6
+  - first:
+      213: -734282563311267814
+    second: Khong_Co_Tieu_e61_20260319235706_7
+  - first:
+      213: -4315827639422792737
+    second: Khong_Co_Tieu_e61_20260319235706_8
+  - first:
+      213: 3051503004191592205
+    second: Khong_Co_Tieu_e61_20260319235706_9
+  - first:
+      213: -6317917437151593826
+    second: Khong_Co_Tieu_e61_20260319235706_10
+  - first:
+      213: 2985102939444418771
+    second: Khong_Co_Tieu_e61_20260319235706_11
+  - first:
+      213: 1187149717021740922
+    second: Khong_Co_Tieu_e61_20260319235706_12
+  - first:
+      213: 974485826240119730
+    second: Khong_Co_Tieu_e61_20260319235706_13
+  - first:
+      213: 2524441223008889605
+    second: Khong_Co_Tieu_e61_20260319235706_14
+  - first:
+      213: 8455990672069126654
+    second: Khong_Co_Tieu_e61_20260319235706_15
+  - first:
+      213: -670940566407460248
+    second: Khong_Co_Tieu_e61_20260319235706_16
+  - first:
+      213: -6898864059359804333
+    second: Khong_Co_Tieu_e61_20260319235706_17
+  - first:
+      213: -5443515160458881914
+    second: Khong_Co_Tieu_e61_20260319235706_18
+  - first:
+      213: 5429905497254064268
+    second: Khong_Co_Tieu_e61_20260319235706_19
+  - first:
+      213: -7370035834241885644
+    second: Khong_Co_Tieu_e61_20260319235706_20
+  - first:
+      213: 2584199911631392095
+    second: Khong_Co_Tieu_e61_20260319235706_21
+  - first:
+      213: -6557479293417031515
+    second: Khong_Co_Tieu_e61_20260319235706_22
+  - first:
+      213: -7112435115870917377
+    second: Khong_Co_Tieu_e61_20260319235706_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_0
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 1790
+        width: 324
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd36341331cd4dd0800000000000000
+      internalID: -2500129792994165315
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_1
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1814
+        width: 221
+        height: 317
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e049a459d7afbc6d0800000000000000
+      internalID: -2969004112038161394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_2
+      rect:
+        serializedVersion: 2
+        x: 1510
+        y: 2017
+        width: 193
+        height: 122
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e96de749fd56480800000000000000
+      internalID: -8906466859179139562
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_3
+      rect:
+        serializedVersion: 2
+        x: 1700
+        y: 2118
+        width: 137
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72878c2801520b5c0800000000000000
+      internalID: -4201817699492792281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_4
+      rect:
+        serializedVersion: 2
+        x: 1503
+        y: 1807
+        width: 213
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 062ebc4c07c033ee0800000000000000
+      internalID: -1282667790392892832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_5
+      rect:
+        serializedVersion: 2
+        x: 1723
+        y: 1802
+        width: 201
+        height: 192
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: effd5fe89048adf90800000000000000
+      internalID: -6928079900168036354
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_6
+      rect:
+        serializedVersion: 2
+        x: 1080
+        y: 1589
+        width: 170
+        height: 161
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b5b5aa0b983095a0800000000000000
+      internalID: -6516646422255389258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_7
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 1390
+        width: 313
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a10911926ed4fc5f0800000000000000
+      internalID: -734282563311267814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_8
+      rect:
+        serializedVersion: 2
+        x: 1619
+        y: 1607
+        width: 89
+        height: 128
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb4460d0a91b14c0800000000000000
+      internalID: -4315827639422792737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_9
+      rect:
+        serializedVersion: 2
+        x: 1712
+        y: 1607
+        width: 88
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0f80e390dd195a20800000000000000
+      internalID: 3051503004191592205
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_10
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 947
+        width: 292
+        height: 350
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9a355e809f3258a0800000000000000
+      internalID: -6317917437151593826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_11
+      rect:
+        serializedVersion: 2
+        x: 1481
+        y: 1153
+        width: 188
+        height: 124
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d81f83ce473d6920800000000000000
+      internalID: 2985102939444418771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_12
+      rect:
+        serializedVersion: 2
+        x: 1644
+        y: 1216
+        width: 137
+        height: 176
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7f494ab06a997010800000000000000
+      internalID: 1187149717021740922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_13
+      rect:
+        serializedVersion: 2
+        x: 1448
+        y: 940
+        width: 222
+        height: 217
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b302b722b1168d00800000000000000
+      internalID: 974485826240119730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_14
+      rect:
+        serializedVersion: 2
+        x: 874
+        y: 524
+        width: 309
+        height: 386
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b2cc1daed980320800000000000000
+      internalID: 2524441223008889605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_15
+      rect:
+        serializedVersion: 2
+        x: 1207
+        y: 734
+        width: 89
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef962b8e6b6b95570800000000000000
+      internalID: 8455990672069126654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_16
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 528
+        width: 103
+        height: 338
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86a42e11c1750b6f0800000000000000
+      internalID: -670940566407460248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_17
+      rect:
+        serializedVersion: 2
+        x: 1633
+        y: 527
+        width: 233
+        height: 216
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 354462490bf4240a0800000000000000
+      internalID: -6898864059359804333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_18
+      rect:
+        serializedVersion: 2
+        x: 1872
+        y: 509
+        width: 135
+        height: 309
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68415637dcfb474b0800000000000000
+      internalID: -5443515160458881914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_19
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 518
+        width: 110
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c80f4c7e746ea5b40800000000000000
+      internalID: 5429905497254064268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_20
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 69
+        width: 326
+        height: 404
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43adc16f47f58b990800000000000000
+      internalID: -7370035834241885644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_21
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 298
+        width: 216
+        height: 139
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d8261c02cecd320800000000000000
+      internalID: 2584199911631392095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_22
+      rect:
+        serializedVersion: 2
+        x: 1675
+        y: 416
+        width: 99
+        height: 99
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a8f5ed53572ff4a0800000000000000
+      internalID: -6557479293417031515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Khong_Co_Tieu_e61_20260319235706_23
+      rect:
+        serializedVersion: 2
+        x: 1504
+        y: 55
+        width: 256
+        height: 237
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffcef7602fd8b4d90800000000000000
+      internalID: -7112435115870917377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Khong_Co_Tieu_e61_20260319235706_0: -2500129792994165315
+      Khong_Co_Tieu_e61_20260319235706_1: -2969004112038161394
+      Khong_Co_Tieu_e61_20260319235706_10: -6317917437151593826
+      Khong_Co_Tieu_e61_20260319235706_11: 2985102939444418771
+      Khong_Co_Tieu_e61_20260319235706_12: 1187149717021740922
+      Khong_Co_Tieu_e61_20260319235706_13: 974485826240119730
+      Khong_Co_Tieu_e61_20260319235706_14: 2524441223008889605
+      Khong_Co_Tieu_e61_20260319235706_15: 8455990672069126654
+      Khong_Co_Tieu_e61_20260319235706_16: -670940566407460248
+      Khong_Co_Tieu_e61_20260319235706_17: -6898864059359804333
+      Khong_Co_Tieu_e61_20260319235706_18: -5443515160458881914
+      Khong_Co_Tieu_e61_20260319235706_19: 5429905497254064268
+      Khong_Co_Tieu_e61_20260319235706_2: -8906466859179139562
+      Khong_Co_Tieu_e61_20260319235706_20: -7370035834241885644
+      Khong_Co_Tieu_e61_20260319235706_21: 2584199911631392095
+      Khong_Co_Tieu_e61_20260319235706_22: -6557479293417031515
+      Khong_Co_Tieu_e61_20260319235706_23: -7112435115870917377
+      Khong_Co_Tieu_e61_20260319235706_3: -4201817699492792281
+      Khong_Co_Tieu_e61_20260319235706_4: -1282667790392892832
+      Khong_Co_Tieu_e61_20260319235706_5: -6928079900168036354
+      Khong_Co_Tieu_e61_20260319235706_6: -6516646422255389258
+      Khong_Co_Tieu_e61_20260319235706_7: -734282563311267814
+      Khong_Co_Tieu_e61_20260319235706_8: -4315827639422792737
+      Khong_Co_Tieu_e61_20260319235706_9: 3051503004191592205
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

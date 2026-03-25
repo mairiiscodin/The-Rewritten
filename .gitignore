@@ -1,0 +1,15 @@
+# Các thư mục tạm và thư viện tự sinh (Nặng và không cần up)
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Mm]emoryCaptures/
+
+# Các file tự sinh của Visual Studio / JetBrains Rider
+.vs/
+.idea/
+*.sln
+*.csproj
+*.unitypackage

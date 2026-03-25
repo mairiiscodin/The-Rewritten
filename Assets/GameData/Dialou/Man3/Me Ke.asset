@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de2ed09616384d24097dde429e8a70d6, type: 3}
+  m_Name: Me Ke
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  lines:
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "M\u1EB9 K\u1EBF"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "N\xE0y con kia, \u0111i \u0111\xE2u \u0111\u1EA5y"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 4012337298808273448, guid: b941255f9bc882f4989b7cadd7de3d80, type: 3}
+    characterName: "Ng\u01B0\u1EDDi ch\u1ECB"
+    dialoguePanel: {fileID: -4294376754702429540, guid: d7ae7aa96533dfe48acc5c18555a67e5, type: 3}
+    text: "Con c\xF3 h\u1EB9n v\u1EDBi b\u1EA1n \u1EA1"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "M\u1EB9 K\u1EBF"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "Ch\u01A1i b\u1EDDi g\xEC, \u0111i ra ao b\u1EAFt c\xE1 v\u1EDBi em t\u1ED1i
+      c\xF2n n\u1EA5u c\u01A1m"
+    enablePaperShake: 0

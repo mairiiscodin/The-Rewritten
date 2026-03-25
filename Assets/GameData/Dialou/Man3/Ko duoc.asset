@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de2ed09616384d24097dde429e8a70d6, type: 3}
+  m_Name: Ko duoc
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  lines:
+  - portraitImage: {fileID: 4012337298808273448, guid: b941255f9bc882f4989b7cadd7de3d80, type: 3}
+    characterName: "Ng\u01B0\u1EDDi ch\u1ECB"
+    dialoguePanel: {fileID: -4294376754702429540, guid: d7ae7aa96533dfe48acc5c18555a67e5, type: 3}
+    text: "M\xECnh ph\u1EA3i nhanh bi\u1EBFn th\xE0nh ng\u01B0\u1EDDi"
+    enablePaperShake: 1

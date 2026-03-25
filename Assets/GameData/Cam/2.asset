@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: de2ed09616384d24097dde429e8a70d6, type: 3}
+  m_Name: 2
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueSequence
+  lines:
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "Ng\u01B0\u1EDDi M\u1EB9"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "Con g\xE1i \xE0..."
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "Ng\u01B0\u1EDDi M\u1EB9"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "S\u1EAFp t\u1EDBi nghe n\xF3i vua s\u1EBD qua l\xE0ng m\xECnh \u0111\u1EC3
+      tuy\u1EC3n v\u1EE3"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "Ng\u01B0\u1EDDi M\u1EB9"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "T\xE0i s\u1EA3n gi\u1EDD nh\xE0 m\xECnh v\u1EC1 sau c\u0169ng thu\u1ED9c
+      v\u1EC1 con kia"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "Ng\u01B0\u1EDDi M\u1EB9"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "T\u1EA5m th\xE2n gi\xE0 n\xE0y sau c\xF9ng c\u0169ng ch\u1EC9 c\xF3 con
+      l\xE0m ch\u1ED7 d\u1EF1a"
+    enablePaperShake: 0
+  - portraitImage: {fileID: 1813064971572042761, guid: bd4936d927545bc43b9846db58ecf1f8, type: 3}
+    characterName: "Ng\u01B0\u1EDDi M\u1EB9"
+    dialoguePanel: {fileID: 8393923453351775687, guid: 9acfe5a22078385458aec2b9940fcd9a, type: 3}
+    text: "H\xE3y c\u1ED1 ch\u1EDBp c\u01A1 h\u1ED9i n\xE0y m\xE0 b\xE1o hi\u1EBFu
+      m\u1EB9, con nh\xE9!"
+    enablePaperShake: 0
