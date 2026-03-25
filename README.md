@@ -1,126 +1,113 @@
-# GameJam Project - Baba Is You Clone
+# The Rewritten
 
-## Tổng quan
-Game puzzle 2D kiểu Baba Is You, ngườii chơi di chuyển các khối để tạo luật và hoàn thành màn chơi.
+## Overview
+A 2D puzzle game inspired by Baba Is You, where players move word blocks to construct rules and solve levels by altering world behavior.
 
-## Cấu trúc Project
+## Project Structure
 
 ### 📁 Scripts/GamePlay/
-Các script gameplay chính:
+Core gameplay scripts:
 
-| File | Mô tả |
-|------|-------|
-| **GameManager.cs** | Quản lý entities, rules, win condition |
-| **MovementController.cs** | Xử lý di chuyển, đẩy entities, smooth animation |
-| **Entity.cs** | Đại diện cho mọi đối tượng trong game (player, đá, tường, chữ...) |
-| **IGridEntity.cs** | Interface cho entities trên grid |
-| **GridManager.cs** | Quản lý hệ thống lưới, hiển thị grid trong Scene |
-| **GridConfig.cs** | ScriptableObject cấu hình kích thước và vị trí lưới |
-| **InputHandler.cs** | Xử lý input từ bàn phím (di chuyển, undo, restart) |
-| **UndoManager.cs** | Quản lý lịch sử để undo (Ctrl+Z) |
-| **GameState.cs** | Lưu trữ state cho undo system |
-| **GameConfig.cs** | Enums: ObjectName, WordType |
+| File | Description |
+|------|-------------|
+| **GameManager.cs** | Manages entities, active rules, and win conditions |
+| **MovementController.cs** | Handles movement, pushing logic, and smooth transitions |
+| **Entity.cs** | Base representation of all game objects (player, rocks, walls, words, etc.) |
+| **IGridEntity.cs** | Interface for grid based entities |
+| **GridManager.cs** | Controls grid logic and scene visualization |
+| **GridConfig.cs** | ScriptableObject for grid size and positioning settings |
+| **InputHandler.cs** | Processes keyboard input (movement, undo, restart) |
+| **UndoManager.cs** | Stores move history for undo functionality |
+| **GameState.cs** | Saves state snapshots for undo system |
+| **GameConfig.cs** | Defines enums such as ObjectName and WordType |
 
 ### 📁 Scripts/MainMenuController/
-- **MainMenuManager.cs** - Quản lý main menu
-- **MenuButton.cs** - Xử lý button trong menu
-- **SceneTransitionManager.cs** - Chuyển scene
-- **GlitchText.cs** - Hiệu ứng text glitch
+- **MainMenuManager.cs**: Controls main menu flow  
+- **MenuButton.cs**: Handles menu button interactions  
+- **SceneTransitionManager.cs**: Manages scene loading transitions  
+- **GlitchText.cs**: Creates glitch text visual effects  
 
 ### 📁 Scripts/CutSceneController/
-- **CutsceneManager.cs** - Quản lý cutscene
+- **CutsceneManager.cs**: Handles cutscene progression and timing  
 
 ## Entity System
 
 ### Entity.cs
-Mọi đối tượng trong game đều là Entity:
+All interactive objects inherit from **Entity**.
 
-**Properties:**
-- `objectName` - Loại object (Chi, TheWatcher, Em, Da, Tuong, Hoa)
-- `isText` - Có phải cục chữ không
-- `wordType` - Loại chữ (nếu là text)
-- `isYou/isPush/isStop/isWin` - Trạng thái luật hiện tại
-- `dustParticle` - Particle effect khi di chuyển (tùy chọn)
+### Main Properties
+- `objectName`: Object category (Chi, TheWatcher, Em, Rock, Wall, Flower)  
+- `isText`: Determines whether the object is a word block  
+- `wordType`: Word classification for text entities  
+- `isYou / isPush / isStop / isWin`: Active rule states  
+- `dustParticle`: Optional movement particle effect  
 
-**Methods:**
-- `SetGridPosition(Vector2Int)` - Di chuyển đến vị trí grid
-- `SetMovingAnimation(bool, Vector2Int)` - Bật/tắt animation + dust theo hướng
-- `SnapToGrid()` - Snap về vị trí lưới gần nhất
+### Main Methods
+- `SetGridPosition(Vector2Int)` updates grid position  
+- `SetMovingAnimation(bool, Vector2Int)` controls movement animation and particles  
+- `SnapToGrid()` aligns entity to nearest grid cell  
 
-### Luật (Rules)
-Ngữ pháp: `[CHỦ] LÀ [VỊ]`
-- Ví dụ: "CHỊ LÀ BẠN" → Object Chi có isYou = true
-- "THE WATCHER LÀ BẠN" → Object TheWatcher có isYou = true (ngang hàng với CHỊ)
-- "ĐÁ LÀ ĐẨY" → Object Da có isPush = true
+## Rule System
+
+Rule syntax follows:
+
+**[SUBJECT] IS [PROPERTY]**
+
+Examples:
+- **NGUOI LA CHI** → Chi becomes controllable  
+- **NGUOI LA TA** → The Watcher becomes controllable  
+- **DA LA DAY** → Rocks become pushable  
 
 ## Grid System
 
 ### GridConfig (ScriptableObject)
-- `cellSize` - Kích thước mỗi ô (mặc định 1)
-- `gridWidth/gridHeight` - Kích thước lưới
-- `autoCenter` - Tự động căn giữa tại (0,0)
+- `cellSize`: Size of each grid cell (default = 1)  
+- `gridWidth / gridHeight`: Grid dimensions  
+- `autoCenter`: Automatically centers grid at origin  
 
 ### GridManager
-- Chuyển đổi World ↔ Grid position
-- Vẽ grid trong Scene view
-- Kiểm tra bounds
+- Converts world positions to grid positions  
+- Draws grid in Scene view  
+- Validates bounds  
 
-## Input
+## Input Controls
 
-### Phím tắt
-| Phím | Chức năng |
-|------|-----------|
-| WASD / Arrow Keys | Di chuyển |
-| Z hoặc Ctrl+Z | Undo |
+| Key | Function |
+|-----|----------|
+| WASD / Arrow Keys | Move |
+| Z or Ctrl+Z | Undo |
 | R | Restart level |
-| G | Snap all to grid (debug) |
+| G | Snap all entities to grid (debug) |
 
-## Dust Particle Effect
+## Particle Effects
 
-### Cách setup:
-1. Thêm ParticleSystem vào prefab entity
-2. Cấu hình ParticleSystem:
-   - **Emission**: Rate over Time = 0, Rate over Distance = 25
-   - **Shape**: Circle, Radius = 0.2
-   - **Start Lifetime**: 0.3-0.6
-   - **Start Size**: 0.05-0.15
-   - **Start Color**: (0.8, 0.8, 0.8, 0.6)
-3. Kéo ParticleSystem vào slot `Dust Particle` trong Entity component
+### Dust Movement Effect
+Each entity can optionally use a particle system during movement.
 
-### Tính năng:
-- Dust tự động bật khi di chuyển, tắt khi dừng
-- Rotation của shape tự động xoay theo hướng di chuyển:
-  - Up: 90°
-  - Down: -90°
-  - Left: 180°
-  - Right: 0°
-
-## Animation
-
-Entity.cs không còn auto-find Animator nữa. Nếu cần animation:
-1. Tự thêm Animator component vào GameObject
-2. Tự viết script riêng để điều khiển animation
+### Features
+- Activates while moving, stops when idle  
+- Automatically rotates based on movement direction  
 
 ## Undo System
 
-- UndoManager lưu stack các GameState
-- Mỗi bước di chuyển tự động save state
-- Max undo steps: 100 (có thể config)
+- Stores previous states using a stack based system  
+- Saves automatically after each move  
+- Maximum undo steps: 100  
 
 ## Scenes
 
-- **MainMenu** - Menu chính
-- **MainScence** - Gameplay chính
-- **Cutscene** - Cutscene
+- **MainMenu**: Main menu interface  
+- **MainScene**: Core gameplay scene  
+- **Cutscene**: Story cutscene scene  
 
 ## Dependencies
 
-- Unity Input System (new)
-- Unity Particle System
+- Unity Input System  
+- Unity Particle System  
 
 ## Notes
 
-- Tất cả entities tự động snap về grid khi start (nếu autoSnapOnStart = true)
-- Nếu không có luật BẠN nào, CHỊ tự động là BẠN (autoEnableChiAsPlayer)
-- Cache entities theo grid position để optimize collision check
-- Các khối chữ sprite 24×24 px cần đặt **Scale = 3.6** để vừa khít với kích thước 1 ô entity
+- Entities automatically snap to grid at start if enabled  
+- If no active **YOU** rule exists, Chi becomes controllable by default  
+- Grid position caching is used for collision optimization  
+- Word block sprites (24×24 px) use **Scale = 3.6** for correct grid fit  
